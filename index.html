@@ -275,6 +275,13 @@ a.src:hover{color:var(--signal)}
 .contact .btn-primary:hover{background:#fff;color:var(--ink)}
 .contact .btn-ghost{border-color:rgba(251,252,250,.3);color:var(--bone)}
 .contact .btn-ghost:hover{border-color:#fff;background:rgba(251,252,250,.07)}
+.contact-grid{display:grid;gap:40px;align-items:start}
+.contact-grid>*{min-width:0}
+.contact .contact-mail{font-size:16px;margin-top:14px}
+.contact .contact-mail a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.agenda{background:#fff;border-radius:18px;overflow:hidden}
+.agenda iframe{display:block;width:100%;height:1000px;border:0}
+@media (min-width:960px){.contact-grid{grid-template-columns:.8fr 1.2fr;gap:56px}.agenda iframe{height:760px}}
 footer{background:var(--ink);color:rgba(251,252,250,.5);border-top:1px solid rgba(251,252,250,.13);padding-block:26px;font-size:13.5px}
 .foot-in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
 footer a{color:rgba(251,252,250,.72);text-decoration:none}
@@ -370,6 +377,7 @@ a.sd:hover{color:var(--signal)}
       <a href="#proyectos">Proyectos</a>
       <a href="#trayectoria">Trayectoria</a>
       <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
       <a class="only-menu" href="https://servisdigital.com" target="_blank" rel="noopener">Servis Digital ↗</a>
     </div>
     <a class="btn btn-primary btn-sm" href="https://servisdigital.com" target="_blank" rel="noopener">Servis Digital ↗</a>
@@ -384,7 +392,7 @@ a.sd:hover{color:var(--signal)}
       <h1>El trabajo repetitivo lo hace <em>el sistema</em>, no tu equipo.</h1>
       <p class="hero-sub">Soy Eduardo Aldaz, fundador de <a class="sd" href="https://servisdigital.com" target="_blank" rel="noopener">Servis Digital</a>. Conecto las herramientas que ya usas, monto agentes de IA que atienden a tus clientes y elimino las tareas manuales que hoy consumen horas de tu semana. Trabajo con clientes de Europa y Latinoamérica.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="https://servisdigital.com/contacto" target="_blank" rel="noopener">Agenda una reunión</a>
+        <a class="btn btn-primary" href="#contacto">Agenda una reunión</a>
         <a class="btn btn-ghost" href="#proyectos">Ver proyectos ↓</a>
       </div>
     </div>
@@ -761,14 +769,19 @@ a.sd:hover{color:var(--signal)}
 
 <!-- ============ CONTACTO ============ -->
 <section class="contact" id="contacto">
-  <div class="wrap">
-    <p class="eyebrow">Siguiente paso</p>
-    <h2>Dime qué tarea te está robando la semana.</h2>
-    <p>Los proyectos los llevo desde Servis Digital. Agenda 30 minutos, me cuentas qué se hace hoy a mano y salimos con una primera idea.</p>
-    <div class="contact-cta">
-      <a class="btn btn-primary" href="https://servisdigital.com/contacto" target="_blank" rel="noopener">Agenda una reunión</a>
-      <a class="btn btn-ghost" href="https://www.linkedin.com/in/eduardoaldazn" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn btn-ghost" href="https://github.com/eduardoaldaz" target="_blank" rel="noopener">GitHub</a>
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">Siguiente paso</p>
+      <h2>Dime qué tarea te está robando la semana.</h2>
+      <p>Elige día y hora: 30 minutos por videollamada, me cuentas qué se hace hoy a mano y salimos con una primera idea. Sin compromiso.</p>
+      <p class="contact-mail">¿Prefieres escribir? <a href="mailto:hola@servisdigital.com">hola@servisdigital.com</a></p>
+      <div class="contact-cta">
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/eduardoaldazn" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/eduardoaldaz" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="agenda">
+      <iframe src="https://cal.com/eduardo-aldaz-4eumov/30min?embed=true&theme=light" title="Elige día y hora para la reunión"></iframe>
     </div>
   </div>
 </section>
